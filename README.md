@@ -7,7 +7,9 @@ Vienkārša Python programma filmu un datorspēļu pierakstīšanai.
 - **B variants - tinker** TODO (A - rich / B - tkinter)
 
 ## Plānotie uzlabojumi
-- TODO: pievieno savas 2–3 plānotās funkcijas.
+- TODO: "Ko skatīties/spēlēt šovakar" (nejaušs ieteikums)
+        Meklēšana (pēc nosaukuma vai žanra)
+        Dzēšana vai statusa maiņa
 
 ## Kā palaist?
 TODO: pievieno īsu lietotāja ceļvedi.
