@@ -15,7 +15,7 @@ Vienkārša Python programma filmu un datorspēļu pierakstīšanai.
 TODO: pievieno īsu lietotāja ceļvedi.
 
 ## MI rīku izmantošana
-TODO: norādi, kam izmantoji MI rīkus projekta gaitā.
+TODO: MI izmantoju idejām un palīdzību ar koda veidošanu
 
 ## Licence
 Nav norādīta.
